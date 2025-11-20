@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospital Clinic Patient Portal</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="navigation">
+      <div class="logo-container">
+        <h4>HealthConnect</h4>
+      </div>
+      <div class="right-nav">
+        <div class="menu">
+          <a href="#">Dashboard</a>
+          <a href="#">Appointments</a>
+          <a href="#">Messages</a>
+          <a href="#">Billing</a>
+          <a href="#">Documents</a>
+        </div>
+        <div class="icon-and-image">
+          <div class="bell-icon">
+            <span class="material-symbols-outlined">notifications</span>
+          </div>
+          <div class="profile-image">
+            <img src="./images/profile.jpg" alt="Profile picture" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="dashboard">
+      <div class="title-container">
+        <h1>Welcome back, Eric</h1>
+        <p>Here's a summary of your health portal.</p>
+      </div>
+      <div class="appointments">
+        <div class="appointments-header">
+          <h2>Upcoming appointments</h2>
+        </div>
+
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Doctor</th>
+              <th>Department</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>July 15, 2024</td>
+              <td>10:00AM</td>
+              <td>Dr. Emily Carter</td>
+              <td>Cardiology</td>
+              <td><span class="badge badge--confirmed">Confirmed</span></td>
+            </tr>
+            <tr>
+              <td>July 22, 2024</td>
+              <td>2:30 PM</td>
+              <td>Dr. Michael Chen</td>
+              <td>Dermatology</td>
+              <td><span class="badge badge--confirmed">Confirmed</span></td>
+            </tr>
+            <tr>
+              <td>August 5, 2024</td>
+              <td>11:00 AM</td>
+              <td>Dr. Olivia Davis</td>
+              <td>Neurology</td>
+              <td><span class="badge badge--scheduled">Scheduled</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="prescription-history">
+        <div class="prescriptions-container">
+          <h2>Prescriptions</h2>
+          <div class="medications">
+            <div class="medication-cards">
+              <div class="med-image">
+                <img src="./images/supplement1.jpg" alt="Prescription bottle" />
+              </div>
+              <div class="med-texts">
+                <h5>Medication A</h5>
+                <p>20mg, 2 refills</p>
+              </div>
+            </div>
+            <div class="medication-cards">
+              <div class="med-image">
+                <img src="./images/supplement2.jpg" alt="Prescription bottle" />
+              </div>
+              <div class="med-texts">
+                <h5>Medication B</h5>
+                <p>50mg, 1 refill</p>
+              </div>
+            </div>
+            <div class="medication-cards">
+              <div class="med-image">
+                <img src="./images/supplement3.jpg" alt="Prescription bottle" />
+              </div>
+              <div class="med-texts">
+                <h5>Medication C</h5>
+                <p>10mg, 3 refills</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="medical-history">
+          <h2>Medical History</h2>
+          <div class="history-container">
+            <a href="#">
+              <div>
+                <div class="conditions">
+                  <h5>Allergies</h5>
+                  <p>Updated: June 20, 2024</p>
+                </div>
+                <div class="icon-med-history">
+                  <span class="material-symbols-outlined"
+                    >keyboard_arrow_right</span
+                  >
+                </div>
+              </div>
+            </a>
+            <a href="#">
+              <div>
+                <div class="conditions">
+                  <h5>Conditions</h5>
+                  <p>Updated: May 15, 2024</p>
+                </div>
+                <div class="icon-med-history">
+                  <span class="material-symbols-outlined"
+                    >keyboard_arrow_right</span
+                  >
+                </div>
+              </div>
+            </a>
+            <a href="#">
+              <div>
+                <div class="conditions">
+                  <h5>Medications</h5>
+                  <p>Updated: July 1, 2024</p>
+                </div>
+                <div class="icon-med-history">
+                  <span class="material-symbols-outlined"
+                    >keyboard_arrow_right</span
+                  >
+                </div>
+              </div>
+            </a>
+            <a href="#">
+              <div>
+                <div class="conditions">
+                  <h5>Immunizations</h5>
+                  <p>Updated: April 22, 2024</p>
+                </div>
+                <div class="icon-med-history">
+                  <span class="material-symbols-outlined"
+                    >keyboard_arrow_right</span
+                  >
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
